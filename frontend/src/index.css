@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Optional: Your Custom GreenDash Variables */
+:root {
+  --primary: #2d6a4f;
+  --secondary: #d8f3dc;
+}
+
+body {
+  background-color: #f8f9fa;
+}
